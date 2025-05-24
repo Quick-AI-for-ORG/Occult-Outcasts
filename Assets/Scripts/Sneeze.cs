@@ -11,6 +11,7 @@ public class Sneeze : MonoBehaviour
     Rigidbody2D rb;
     Animator animator;
     [SerializeField] private Image SneezBar;
+    [SerializeField] private PassengerManager PassengerManager;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -35,6 +36,7 @@ public class Sneeze : MonoBehaviour
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, SneezeJump);
             animator.SetBool("IsJumping", true);
             Timer = 0;
+            PassengerManager.LosePassenger(1f);
 
         }
         if (Input.GetButtonDown("Jump")){
