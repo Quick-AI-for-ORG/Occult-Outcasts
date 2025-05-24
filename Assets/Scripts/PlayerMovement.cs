@@ -8,12 +8,13 @@ public class PlayerMovement : MonoBehaviour
     private bool isFacingRight = false;
     [SerializeField] private float jumpPower = 5f;
     bool isJumping = false;
-
+    private Animator animator;
     Rigidbody2D rb;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+        animator = GetComponent<Animator>();
     }
 
     // Update is called once per frame
@@ -26,16 +27,18 @@ public class PlayerMovement : MonoBehaviour
         {
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpPower);
             isJumping = true;
+            animator.SetBool("IsJumping",isJumping);
         }
     }
     private void FixedUpdate()
     {
         rb.linearVelocity = new Vector2(horizontalInput * moveSpeed * Time.fixedDeltaTime, rb.linearVelocity.y);
+        animator.SetFloat("Speed", Mathf.Abs(rb.linearVelocity.x));
     }
 
     void FlipSprite()
     {
-        if(isFacingRight && horizontalInput <0f || !isFacingRight && horizontalInput >0f)
+        if(isFacingRight && horizontalInput >0f || !isFacingRight && horizontalInput <0f)
         {
             isFacingRight = !isFacingRight;
             Vector3 ls = transform.localScale;
@@ -44,13 +47,14 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
-    private void OnCollisionEnter2D(Collision2D collision)
+  
+
+    private void OnTriggerEnter2D(Collider2D collision)
     {
-        if(collision.gameObject.CompareTag("Ground"))
-        {
-            isJumping = false;
-        }
+        
         isJumping = false;
+        animator.SetBool("IsJumping", isJumping);
+        
     }
 
 }
