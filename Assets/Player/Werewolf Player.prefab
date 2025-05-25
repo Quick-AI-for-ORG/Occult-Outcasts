@@ -255,7 +255,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   TimerDuration: 6
-  SneezeJump: 6
+  SneezeJump: 9
   SneezBar: {fileID: 0}
   PassengerManager: {fileID: -4183228218257368148}
 --- !u!114 &-4183228218257368148
