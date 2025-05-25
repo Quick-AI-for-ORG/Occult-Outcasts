@@ -45,11 +45,14 @@ public class PassengerManager : MonoBehaviour
         }
     }
 
-    private void OnCollisionEnter2D(Collision2D collision)
+     
+    private void OnTriggerEnter2D(Collider2D collision)
     {
-        if(collision.gameObject.CompareTag("Passenger"))
+        Debug.Log("HI");
+        if (collision.gameObject.CompareTag("Passenger"))
         {
             AddPassengers(1);
+            Debug.Log(Passengers);
         }
     }
 }

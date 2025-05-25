@@ -1,8 +1,7 @@
 using UnityEngine;
 
-public class CollectibleLogic : MonoBehaviour
+public class PassengerLogic : MonoBehaviour
 {
-    [SerializeField] private PassengerManager PassengerManager;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -15,11 +14,13 @@ public class CollectibleLogic : MonoBehaviour
         
     }
 
-    private void OnCollisionEnter2D(Collision2D collision)
+    private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.gameObject.CompareTag("Player"))
         {
-            if()
+            gameObject.SetActive(false);
         }
     }
+
+   
 }

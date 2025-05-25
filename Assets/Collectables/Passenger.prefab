@@ -12,10 +12,10 @@ GameObject:
   - component: {fileID: 1375234207732269316}
   - component: {fileID: 5558918765052118345}
   - component: {fileID: 3136418134959668984}
-  - component: {fileID: 5000554241439078782}
+  - component: {fileID: 3237255439118755738}
   m_Layer: 0
   m_Name: Passenger
-  m_TagString: Untagged
+  m_TagString: Passenger
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -122,7 +122,7 @@ BoxCollider2D:
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: 3b230647853fcaa43a16c0a0d0daccdc, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -142,11 +142,11 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.007053893, y: -0.019145772}
+  m_Offset: {x: 0.005061269, y: -0.031500623}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -156,9 +156,9 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.19854164, y: 0.48170844}
+  m_Size: {x: 0.17223784, y: 0.45699874}
   m_EdgeRadius: 0
---- !u!114 &5000554241439078782
+--- !u!114 &3237255439118755738
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -167,6 +167,6 @@ MonoBehaviour:
   m_GameObject: {fileID: 624343041576883713}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 31e821749795b824aadfc8d19e190f1a, type: 3}
+  m_Script: {fileID: 11500000, guid: f152b6ba109fdfb4fb313526d81cec7b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
