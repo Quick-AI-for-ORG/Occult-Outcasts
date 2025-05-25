@@ -3,13 +3,15 @@ using UnityEngine.UI;
 
 public class PassengerManager : MonoBehaviour
 {
-    [SerializeField] private float Passengers = 3f;
+    [SerializeField] private int Passengers = 3;
+    private int MaxPassengers = 5;
     [SerializeField]private Image[] PassengersImages; 
+    
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        UpdatePassengers();
     }
 
     // Update is called once per frame
@@ -18,24 +20,36 @@ public class PassengerManager : MonoBehaviour
         
     }
 
-    public void AddPassengers(float Amount)
+    public void AddPassengers(int Amount)
     {
-        Passengers += Amount;
-        UpdatePassengers();
+        if(Passengers + Amount < MaxPassengers)
+        {
+            Passengers += Amount;
+            UpdatePassengers();
+        }
     }
 
-    public void LosePassenger(float Amount)
+    public void LosePassenger(int Amount)
     {
         Passengers -= Amount;
         UpdatePassengers();
     }
     private void UpdatePassengers()
     {
+        
         float temp = 0;
-        for(int i = PassengersImages.Length - 1; i>= 0; i--)
+        for(int i = 0; i < PassengersImages.Length; i++)
         {
-            PassengersImages[i].gameObject.SetActive(temp < Passengers);
+            PassengersImages[i].gameObject.SetActive(i < Passengers);
             temp++;
+        }
+    }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if(collision.gameObject.CompareTag("Passenger"))
+        {
+            AddPassengers(1);
         }
     }
 }

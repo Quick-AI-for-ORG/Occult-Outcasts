@@ -25,7 +25,6 @@ public class Sneeze : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        Debug.Log(Timer);
         if(Timer < TimerDuration )
         {
             Timer += Time.deltaTime;
@@ -36,7 +35,7 @@ public class Sneeze : MonoBehaviour
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, SneezeJump);
             animator.SetBool("IsJumping", true);
             Timer = 0;
-            PassengerManager.LosePassenger(1f);
+            PassengerManager.LosePassenger(1);
 
         }
         if (Input.GetButtonDown("Jump")){
