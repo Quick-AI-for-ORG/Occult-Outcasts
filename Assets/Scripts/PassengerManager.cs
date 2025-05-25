@@ -14,11 +14,7 @@ public class PassengerManager : MonoBehaviour
         UpdatePassengers();
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
+    
 
     public void AddPassengers(int Amount)
     {

@@ -1,0 +1,38 @@
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
+public class CoingManager : MonoBehaviour
+{
+    private int Coins = 0;
+
+    [SerializeField] TMP_Text CoinsText;
+    
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        // put here the load for the coins
+        CoinsText.text = Coins.ToString();
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+
+ 
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        Debug.Log("Coin collision");
+        if (collision.gameObject.CompareTag("Coin"))
+        {
+            Debug.Log("inside Coin collision");
+            Coins++;
+            // Save coins
+            CoinsText.text = Coins.ToString();
+
+
+
+        }
+    }
+}
