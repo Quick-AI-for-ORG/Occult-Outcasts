@@ -88,7 +88,7 @@ GameObject:
   - component: {fileID: 4370350872185184968}
   - component: {fileID: 7496782582697742358}
   m_Layer: 5
-  m_Name: Canvas
+  m_Name: WerewolfUI
   m_TagString: Passenger
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
