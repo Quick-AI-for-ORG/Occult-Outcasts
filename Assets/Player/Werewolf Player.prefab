@@ -19,6 +19,7 @@ GameObject:
   - component: {fileID: -4183228218257368148}
   - component: {fileID: 5918905312402868733}
   - component: {fileID: -2794835348677234265}
+  - component: {fileID: 4134145713079860193}
   m_Layer: 0
   m_Name: Werewolf Player
   m_TagString: Player
@@ -298,6 +299,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f5458d5114677c845a364e36cb8228ef, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &4134145713079860193
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1778983312387076484}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 693cc500dd5d3b142b9c4f69354ca3c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  pauseMenuUI: {fileID: 5988433621957148452, guid: e74d8049bdf12fb47b95af1432380e33, type: 3}
 --- !u!1 &4256982041129896790
 GameObject:
   m_ObjectHideFlags: 0
