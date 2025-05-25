@@ -2,7 +2,7 @@ using System.Threading;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class Sneeze : MonoBehaviour
+public class SneezeLogic : MonoBehaviour
 {
 
     [SerializeField] float TimerDuration = 10f;
@@ -32,14 +32,27 @@ public class Sneeze : MonoBehaviour
         }
         else
         {
-            rb.linearVelocity = new Vector2(rb.linearVelocity.x, SneezeJump);
-            animator.SetBool("IsJumping", true);
-            Timer = 0;
-            PassengerManager.LosePassenger(1);
+            Sneeze();
 
         }
         if (Input.GetButtonDown("Jump")){
             Timer = 0;
+        }
+    }
+
+    private void Sneeze()
+    {
+        rb.linearVelocity = new Vector2(rb.linearVelocity.x, SneezeJump);
+        animator.SetBool("IsJumping", true);
+        Timer = 0;
+        PassengerManager.LosePassenger(1);
+    }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if(collision.gameObject.CompareTag("Furry"))
+        {
+            Sneeze();
         }
     }
 }

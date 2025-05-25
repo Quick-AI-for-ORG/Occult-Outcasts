@@ -44,11 +44,11 @@ public class PassengerManager : MonoBehaviour
      
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        Debug.Log("HI");
+        
         if (collision.gameObject.CompareTag("Passenger"))
         {
             AddPassengers(1);
-            Debug.Log(Passengers);
+            
         }
     }
 }
