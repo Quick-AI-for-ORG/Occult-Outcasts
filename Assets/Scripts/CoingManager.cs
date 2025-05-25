@@ -11,6 +11,7 @@ public class CoingManager : MonoBehaviour
     void Start()
     {
         // put here the load for the coins
+        Coins = PlayerPrefs.GetInt("Coins", 0);
         CoinsText.text = Coins.ToString();
     }
 
@@ -30,6 +31,7 @@ public class CoingManager : MonoBehaviour
             Coins++;
             // Save coins
             CoinsText.text = Coins.ToString();
+            PlayerPrefs.SetInt("Coins", Coins);
 
 
 
