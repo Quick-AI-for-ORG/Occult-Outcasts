@@ -86,8 +86,8 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_Sprite: {fileID: -9125572822849944162, guid: f8f4f78f4e841374f9a3ac57f29033cf, type: 3}
+  m_SortingOrder: 2
+  m_Sprite: {fileID: 4723107735738678597, guid: 76627dd7fc73b0449826cf4f26d65a5b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -135,7 +135,7 @@ BoxCollider2D:
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: 3b230647853fcaa43a16c0a0d0daccdc, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -159,17 +159,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: -0.008390665}
+  m_Offset: {x: 0.02710706, y: -0.015810251}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.78, y: 0.59}
+    oldSize: {x: 1.1142857, y: 0.82857144}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.80980897, y: 0.6252117}
+  m_Size: {x: 1.0266646, y: 0.77558565}
   m_EdgeRadius: 0
 --- !u!114 &6204924345223512875
 MonoBehaviour:
@@ -256,7 +256,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f6f01d5f46069fe45a707f337f2fb47e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  TimerDuration: 6
+  TimerDuration: 4
   SneezeJump: 9
   SneezBar: {fileID: 0}
   PassengerManager: {fileID: -4183228218257368148}
