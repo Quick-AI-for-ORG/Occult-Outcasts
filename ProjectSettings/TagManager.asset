@@ -8,6 +8,8 @@ TagManager:
   - Passenger
   - Coin
   - Furry
+  - Barrier
+  - EndZone
   layers:
   - Default
   - TransparentFX

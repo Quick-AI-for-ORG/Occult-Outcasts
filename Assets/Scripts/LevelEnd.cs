@@ -8,6 +8,8 @@ public class LevelEnd : MonoBehaviour
         if(collision.CompareTag("Player"))
         {
             Debug.Log("CONGRATULATIONS YOUNG PERSON");
+            Time.timeScale = 0f;
+
         }
     }
 }

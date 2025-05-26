@@ -312,6 +312,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pauseMenuUI: {fileID: 5988433621957148452, guid: e74d8049bdf12fb47b95af1432380e33, type: 3}
+  PlayerMovement: {fileID: 6204924345223512875}
+  SneezeLogic: {fileID: 1269716564095782712}
 --- !u!1 &4256982041129896790
 GameObject:
   m_ObjectHideFlags: 0

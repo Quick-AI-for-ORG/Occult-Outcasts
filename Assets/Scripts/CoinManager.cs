@@ -1,7 +1,7 @@
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
-public class CoingManager : MonoBehaviour
+public class CoinManager : MonoBehaviour
 {
     private int Coins = 0;
 
@@ -31,10 +31,16 @@ public class CoingManager : MonoBehaviour
             Coins++;
             // Save coins
             CoinsText.text = Coins.ToString();
-            PlayerPrefs.SetInt("Coins", Coins);
+            
 
 
 
         }
+        if (collision.gameObject.CompareTag("EndZone"))
+        {
+            PlayerPrefs.SetInt("Coins", Coins);
+        }
+
+        
     }
 }

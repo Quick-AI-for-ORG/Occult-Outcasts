@@ -1,6 +1,6 @@
 using UnityEngine;
-
-public class OutOfBoundsCheck : MonoBehaviour
+using UnityEngine.SceneManagement;
+public class StateManager : MonoBehaviour
 {
     private Camera MainCamera;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -22,7 +22,30 @@ public class OutOfBoundsCheck : MonoBehaviour
             {
                 moveScript.enabled = false;
             }
-            Debug.Log("YOU DED HEHEHEHEEH");
+            Lose();
+        }
+
+        if(Input.GetKeyDown(KeyCode.R))
+        {
+            Lose();
         }
     }
+
+    private static void Lose()
+    {
+        Scene CurrentScene = SceneManager.GetActiveScene();
+        SceneManager.LoadScene(CurrentScene.name);
+    }
+
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if(collision.gameObject.CompareTag("Barrier"))
+        {
+            Lose();
+        }
+        
+    }
 }
+
+

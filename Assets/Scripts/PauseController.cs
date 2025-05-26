@@ -2,9 +2,12 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 
 public class PauseController : MonoBehaviour
+
 {
     [SerializeField] private GameObject pauseMenuUI;
-    
+    [SerializeField] private PlayerMovement PlayerMovement;
+    [SerializeField] private SneezeLogic SneezeLogic;
+
     private bool IsPaused = false;
 
     // Update is called once per frame
@@ -27,6 +30,8 @@ public class PauseController : MonoBehaviour
     {
         pauseMenuUI.SetActive(false);
         Time.timeScale = 1f;
+        PlayerMovement.enabled = true;
+        SneezeLogic.enabled = true;
         IsPaused = false;
         
     }
@@ -35,7 +40,10 @@ public class PauseController : MonoBehaviour
     {
         pauseMenuUI.SetActive(true);
         Time.timeScale = 0f;
+        PlayerMovement.enabled = false;
+        SneezeLogic.enabled = false;
         IsPaused = true;
+
     }
 
     public void ExitGame()
