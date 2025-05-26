@@ -12,6 +12,7 @@ public class SneezeLogic : MonoBehaviour
     Animator animator;
     [SerializeField] private Image SneezBar;
     [SerializeField] private PassengerManager PassengerManager;
+    private AudioSource audio;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -20,6 +21,7 @@ public class SneezeLogic : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
         Timer = 0f;
+        audio = GetComponent<AudioSource>();
     }
 
     // Update is called once per frame
@@ -42,6 +44,7 @@ public class SneezeLogic : MonoBehaviour
 
     private void Sneeze()
     {
+        audio.Play();
         rb.linearVelocity = new Vector2(rb.linearVelocity.x, SneezeJump);
         animator.SetBool("IsJumping", true);
         Timer = 0;
