@@ -34,6 +34,7 @@ public class StateManager : MonoBehaviour
     private static void Lose()
     {
         Scene CurrentScene = SceneManager.GetActiveScene();
+        Time.timeScale = 1f;
         SceneManager.LoadScene(CurrentScene.name);
     }
 

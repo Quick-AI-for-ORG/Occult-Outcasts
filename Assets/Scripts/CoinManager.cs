@@ -6,12 +6,15 @@ public class CoinManager : MonoBehaviour
     private int Coins = 0;
 
     [SerializeField] TMP_Text CoinsText;
+    [SerializeField] PassengerManager passengerManager;
+    [SerializeField] int PassengerCoinMult = 5;
+    
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         // put here the load for the coins
-        Coins = PlayerPrefs.GetInt("Coins", 0);
+        Coins = 0;
         CoinsText.text = Coins.ToString();
     }
 
@@ -38,7 +41,8 @@ public class CoinManager : MonoBehaviour
         }
         if (collision.gameObject.CompareTag("EndZone"))
         {
-            PlayerPrefs.SetInt("Coins", Coins);
+            Coins += PlayerPrefs.GetInt("Coins", 0);
+            PlayerPrefs.SetInt("Coins", Coins + passengerManager.Passengers * PassengerCoinMult);
         }
 
         

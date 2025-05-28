@@ -3,7 +3,7 @@ using UnityEngine.UI;
 
 public class PassengerManager : MonoBehaviour
 {
-    [SerializeField] private int Passengers = 3;
+    [SerializeField] public int Passengers = 3;
     private int MaxPassengers = 5;
     [SerializeField]private Image[] PassengersImages; 
     
