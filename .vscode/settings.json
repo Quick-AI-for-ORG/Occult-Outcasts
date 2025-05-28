@@ -56,5 +56,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "Occult Outcasts.sln"
+    "dotnet.defaultSolution": "Occult-Outcasts.sln"
 }
