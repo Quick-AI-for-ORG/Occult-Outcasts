@@ -13849,6 +13849,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3583824641756440810, guid: ee6d59717cdcfee4d8a19bd05c20caf9, type: 3}
+      propertyPath: m_UiScaleMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3583824641756440810, guid: ee6d59717cdcfee4d8a19bd05c20caf9, type: 3}
+      propertyPath: m_ReferenceResolution.x
+      value: 1920
+      objectReference: {fileID: 0}
+    - target: {fileID: 3583824641756440810, guid: ee6d59717cdcfee4d8a19bd05c20caf9, type: 3}
+      propertyPath: m_ReferenceResolution.y
+      value: 1080
+      objectReference: {fileID: 0}
     - target: {fileID: 4276112901600880803, guid: ee6d59717cdcfee4d8a19bd05c20caf9, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -13860,6 +13872,10 @@ PrefabInstance:
     - target: {fileID: 4662941483571811567, guid: ee6d59717cdcfee4d8a19bd05c20caf9, type: 3}
       propertyPath: m_Name
       value: EndScreen
+      objectReference: {fileID: 0}
+    - target: {fileID: 4662941483571811567, guid: ee6d59717cdcfee4d8a19bd05c20caf9, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
