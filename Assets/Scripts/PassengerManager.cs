@@ -5,7 +5,8 @@ public class PassengerManager : MonoBehaviour
 {
     [SerializeField] public int Passengers = 3;
     private int MaxPassengers = 5;
-    [SerializeField]private Image[] PassengersImages; 
+    [SerializeField]private Image[] PassengersImages;
+    [SerializeField] private StateManager StateManager;
     
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -38,6 +39,10 @@ public class PassengerManager : MonoBehaviour
         {
             PassengersImages[i].gameObject.SetActive(i < Passengers);
             temp++;
+        }
+        if(Passengers == 0)
+        {
+            StateManager.Lose();
         }
     }
 
