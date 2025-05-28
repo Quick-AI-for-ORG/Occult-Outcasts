@@ -14,7 +14,7 @@ public class CoinManager : MonoBehaviour
     void Start()
     {
         // put here the load for the coins
-        Coins = PlayerPrefs.GetInt("Coins", 0);
+        Coins = 0;
         CoinsText.text = Coins.ToString();
     }
 
@@ -41,7 +41,7 @@ public class CoinManager : MonoBehaviour
         }
         if (collision.gameObject.CompareTag("EndZone"))
         {
-
+            Coins += PlayerPrefs.GetInt("Coins", 0);
             PlayerPrefs.SetInt("Coins", Coins + passengerManager.Passengers * PassengerCoinMult);
         }
 
