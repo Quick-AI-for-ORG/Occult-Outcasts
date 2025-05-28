@@ -76,7 +76,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -85,7 +85,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -114,7 +114,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -463,7 +463,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -472,7 +472,21 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      logo31_0: 2234093826777843474
+      logo31_1: -8574197044831643885
+      logo31_10: 1495354069283888064
+      logo31_11: 2996917643502863657
+      logo31_12: 7490579476020968068
+      logo31_13: 3097663182818962840
+      logo31_2: -4267182983142524970
+      logo31_3: -5289135560819169420
+      logo31_4: -8046780771223884743
+      logo31_5: -8207093760353642694
+      logo31_6: -8932478705216415289
+      logo31_7: -801895854328805858
+      logo31_8: 2801305449472253764
+      logo31_9: 4551984110995274298
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
